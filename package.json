@@ -44,7 +44,7 @@
     "grunt-npmcopy": "0.1.0",
     "gzip-js": "0.3.2",
     "load-grunt-tasks": "0.6.0",
-    "npm": "1.4.21",
+    "npm": "11.8.0",
     "qunitjs": "1.14.0",
     "requirejs": "2.1.14",
     "sinon": "1.10.3",
